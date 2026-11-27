@@ -1,0 +1,17 @@
+# Dependencies / local tooling
+node_modules/
+website/node_modules/
+website/.netlify/
+.netlify/
+
+# Secrets / generated local config
+website/config.js
+.env
+.env.*
+
+# OS / editor
+.DS_Store
+*.log
+.check-*.html
+.site.json
+.spots-live.json

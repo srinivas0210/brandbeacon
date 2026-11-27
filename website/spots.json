@@ -1,0 +1,1045 @@
+{
+  "generatedAt": "2026-11-27T19:02:22.863505Z",
+  "city": "Bengaluru",
+  "note": "Potential advertising locations. Placement is subject to retailer approval. Contains Place IDs and BrandBeacon area/category assignments only.",
+  "areas": [
+    "Indiranagar",
+    "Koramangala",
+    "HSR Layout",
+    "Jayanagar",
+    "JP Nagar",
+    "BTM Layout",
+    "Whitefield",
+    "Marathahalli",
+    "Bellandur",
+    "Malleshwaram"
+  ],
+  "categories": [
+    {
+      "id": "kirana",
+      "label": "Kirana / general store"
+    },
+    {
+      "id": "supermarket",
+      "label": "Supermarket"
+    },
+    {
+      "id": "bakery",
+      "label": "Bakery"
+    },
+    {
+      "id": "tea",
+      "label": "Tea shop"
+    },
+    {
+      "id": "juice",
+      "label": "Juice shop"
+    },
+    {
+      "id": "pharmacy",
+      "label": "Pharmacy"
+    }
+  ],
+  "spots": [
+    {
+      "placeId": "ChIJ0-wgcgAXrjsR11RtD7JDCVs",
+      "area": "Indiranagar",
+      "category": "kirana"
+    },
+    {
+      "placeId": "ChIJkbMoEMAXrjsRph3ohwuiZ-M",
+      "area": "Indiranagar",
+      "category": "kirana"
+    },
+    {
+      "placeId": "ChIJj1lDf6gWrjsRCB7AqQYO9kQ",
+      "area": "Indiranagar",
+      "category": "kirana"
+    },
+    {
+      "placeId": "ChIJHdwNj6QWrjsRCvATu4O0v1k",
+      "area": "Indiranagar",
+      "category": "kirana"
+    },
+    {
+      "placeId": "ChIJE2oDcSIXrjsR9kEbE5eR6NI",
+      "area": "Indiranagar",
+      "category": "kirana"
+    },
+    {
+      "placeId": "ChIJywDafgAXrjsRYeCjCXSTXSw",
+      "area": "Indiranagar",
+      "category": "kirana"
+    },
+    {
+      "placeId": "ChIJ_zwM-X4XrjsRTVkXN29tCSE",
+      "area": "Indiranagar",
+      "category": "kirana"
+    },
+    {
+      "placeId": "ChIJDUyXe6cWrjsR_vTqKkuaPXQ",
+      "area": "Indiranagar",
+      "category": "kirana"
+    },
+    {
+      "placeId": "ChIJYd0Ev_QXrjsRA6kPz93U-3M",
+      "area": "Indiranagar",
+      "category": "kirana"
+    },
+    {
+      "placeId": "ChIJGVgbxCoXrjsRxs176OnSvBE",
+      "area": "Indiranagar",
+      "category": "kirana"
+    },
+    {
+      "placeId": "ChIJPcvTkqcWrjsR2dlbFTLXXew",
+      "area": "Indiranagar",
+      "category": "kirana"
+    },
+    {
+      "placeId": "ChIJ4e0oDfoXrjsRlOynS1QhBzs",
+      "area": "Indiranagar",
+      "category": "kirana"
+    },
+    {
+      "placeId": "ChIJw_aDPp8WrjsR0xOqgJh3JD8",
+      "area": "Indiranagar",
+      "category": "kirana"
+    },
+    {
+      "placeId": "ChIJN1damqQXrjsRI-9t3di92PQ",
+      "area": "Indiranagar",
+      "category": "kirana"
+    },
+    {
+      "placeId": "ChIJY2BAJ4QXrjsRVmAAe6QhsDQ",
+      "area": "Indiranagar",
+      "category": "kirana"
+    },
+    {
+      "placeId": "ChIJgUufwMUVrjsRVIOXkvHNWas",
+      "area": "Indiranagar",
+      "category": "kirana"
+    },
+    {
+      "placeId": "ChIJ9V_hmjoXrjsRzWe3O18Au5s",
+      "area": "Indiranagar",
+      "category": "kirana"
+    },
+    {
+      "placeId": "ChIJuxY3FrwXrjsR1YMPpMjHu_4",
+      "area": "Indiranagar",
+      "category": "kirana"
+    },
+    {
+      "placeId": "ChIJ71PWgksXrjsRolz_8t0E_10",
+      "area": "Indiranagar",
+      "category": "kirana"
+    },
+    {
+      "placeId": "ChIJpUSSFqEWrjsRgEtxsc5rcF4",
+      "area": "Indiranagar",
+      "category": "kirana"
+    },
+    {
+      "placeId": "ChIJwxENhKoVrjsR5xd8xFVfie0",
+      "area": "Koramangala",
+      "category": "kirana"
+    },
+    {
+      "placeId": "ChIJXXQQ2CoVrjsRyAl8VCLvlls",
+      "area": "Koramangala",
+      "category": "kirana"
+    },
+    {
+      "placeId": "ChIJfU86yGEUrjsR9TZlfUgZWn0",
+      "area": "Koramangala",
+      "category": "kirana"
+    },
+    {
+      "placeId": "ChIJR8925lwUrjsR8FOCRgaE2t4",
+      "area": "Koramangala",
+      "category": "kirana"
+    },
+    {
+      "placeId": "ChIJ_95hp0gUrjsR5P8oPoZ5Xcc",
+      "area": "Koramangala",
+      "category": "kirana"
+    },
+    {
+      "placeId": "ChIJh2SFoncVrjsRVcoufwb1od0",
+      "area": "Koramangala",
+      "category": "kirana"
+    },
+    {
+      "placeId": "ChIJgzVvuuYVrjsRdWqsb275En0",
+      "area": "Koramangala",
+      "category": "kirana"
+    },
+    {
+      "placeId": "ChIJ49hy-U8UrjsRxEXX68YCuPU",
+      "area": "Koramangala",
+      "category": "kirana"
+    },
+    {
+      "placeId": "ChIJK1HKekgUrjsRKF9syhVyqBk",
+      "area": "Koramangala",
+      "category": "kirana"
+    },
+    {
+      "placeId": "ChIJ16cd3l0UrjsRmL2F3WVGuds",
+      "area": "Koramangala",
+      "category": "kirana"
+    },
+    {
+      "placeId": "ChIJEYEbaV0UrjsRUATlqIP-K0g",
+      "area": "Koramangala",
+      "category": "kirana"
+    },
+    {
+      "placeId": "ChIJX0x9WokUrjsR6i_vXO4uFuo",
+      "area": "Koramangala",
+      "category": "kirana"
+    },
+    {
+      "placeId": "ChIJDw9E3l0UrjsRNbrw_Pw89fQ",
+      "area": "Koramangala",
+      "category": "kirana"
+    },
+    {
+      "placeId": "ChIJ-3BDKWcUrjsRqzJ-rhumUUk",
+      "area": "Koramangala",
+      "category": "kirana"
+    },
+    {
+      "placeId": "ChIJ1XqfWUMUrjsRJs8vdlotA_w",
+      "area": "Koramangala",
+      "category": "kirana"
+    },
+    {
+      "placeId": "ChIJ3d1OIUUUrjsR1JZm8Tp0DBA",
+      "area": "Koramangala",
+      "category": "kirana"
+    },
+    {
+      "placeId": "ChIJ3yGV8U8UrjsRMaX4P2_mLs8",
+      "area": "Koramangala",
+      "category": "kirana"
+    },
+    {
+      "placeId": "ChIJWfMDyvUVrjsRCoR4aWzc4xg",
+      "area": "Koramangala",
+      "category": "kirana"
+    },
+    {
+      "placeId": "ChIJv1o3tuUVrjsRr5m_MVyWvww",
+      "area": "Koramangala",
+      "category": "kirana"
+    },
+    {
+      "placeId": "ChIJuSPxHUkUrjsRFFHZc5FnqUM",
+      "area": "Koramangala",
+      "category": "kirana"
+    },
+    {
+      "placeId": "ChIJLQbvoJ4UrjsRmsvU-F6KTag",
+      "area": "HSR Layout",
+      "category": "kirana"
+    },
+    {
+      "placeId": "ChIJCdJ4lYMUrjsRq5W8hNxlUwo",
+      "area": "HSR Layout",
+      "category": "kirana"
+    },
+    {
+      "placeId": "ChIJ1zY8CBAVrjsR0WSoxboUg54",
+      "area": "HSR Layout",
+      "category": "kirana"
+    },
+    {
+      "placeId": "ChIJtyLEhuQVrjsRdB7J7_ZH6To",
+      "area": "HSR Layout",
+      "category": "kirana"
+    },
+    {
+      "placeId": "ChIJ5b10_ksVrjsRzwe8kX8hbM0",
+      "area": "HSR Layout",
+      "category": "kirana"
+    },
+    {
+      "placeId": "ChIJn0vkJp8UrjsRe1TwboBwuho",
+      "area": "HSR Layout",
+      "category": "kirana"
+    },
+    {
+      "placeId": "ChIJ1T-NlDMVrjsRMkVslo4Ifpo",
+      "area": "HSR Layout",
+      "category": "kirana"
+    },
+    {
+      "placeId": "ChIJv5wzn5QVrjsRAjqbulIxl-E",
+      "area": "HSR Layout",
+      "category": "kirana"
+    },
+    {
+      "placeId": "ChIJBT89gZIUrjsRw6_99OffKqY",
+      "area": "HSR Layout",
+      "category": "kirana"
+    },
+    {
+      "placeId": "ChIJI2An31sVrjsRp-spVb8AGNQ",
+      "area": "HSR Layout",
+      "category": "kirana"
+    },
+    {
+      "placeId": "ChIJ85_xzGEUrjsRjb4eMg2rhJg",
+      "area": "HSR Layout",
+      "category": "kirana"
+    },
+    {
+      "placeId": "ChIJBce1-QAVrjsRzkehjjDdfog",
+      "area": "HSR Layout",
+      "category": "kirana"
+    },
+    {
+      "placeId": "ChIJD7G4mf4VrjsRyMrT54fxuZI",
+      "area": "HSR Layout",
+      "category": "kirana"
+    },
+    {
+      "placeId": "ChIJ7ek9MZoUrjsRhVSEYzlq9kU",
+      "area": "HSR Layout",
+      "category": "kirana"
+    },
+    {
+      "placeId": "ChIJD2eGyY0UrjsRIvN-ks8rJhw",
+      "area": "HSR Layout",
+      "category": "kirana"
+    },
+    {
+      "placeId": "ChIJbyrNw4IUrjsR5BrWsWlwVH8",
+      "area": "HSR Layout",
+      "category": "kirana"
+    },
+    {
+      "placeId": "ChIJ46d391gTrjsRursANWUXBsw",
+      "area": "HSR Layout",
+      "category": "kirana"
+    },
+    {
+      "placeId": "ChIJASoP0lcVrjsR7aMbYvaUxUA",
+      "area": "HSR Layout",
+      "category": "kirana"
+    },
+    {
+      "placeId": "ChIJkzsOzbQVrjsRuD6eMrnF6fc",
+      "area": "HSR Layout",
+      "category": "kirana"
+    },
+    {
+      "placeId": "ChIJke3Ty64VrjsRl1qcM_VmihU",
+      "area": "HSR Layout",
+      "category": "kirana"
+    },
+    {
+      "placeId": "ChIJ6fgRPQsVrjsR-ld4LJo-e3I",
+      "area": "Jayanagar",
+      "category": "kirana"
+    },
+    {
+      "placeId": "ChIJbyBfqacVrjsRSbPqEAa-tQY",
+      "area": "Jayanagar",
+      "category": "kirana"
+    },
+    {
+      "placeId": "ChIJQSxgbj4VrjsRzAzSWET5bgE",
+      "area": "Jayanagar",
+      "category": "kirana"
+    },
+    {
+      "placeId": "ChIJqQOeSpgVrjsRK4V6PT62038",
+      "area": "Jayanagar",
+      "category": "kirana"
+    },
+    {
+      "placeId": "ChIJ4X0EMj0VrjsRqrshd7wn4P8",
+      "area": "Jayanagar",
+      "category": "kirana"
+    },
+    {
+      "placeId": "ChIJn3d-cagVrjsRbvAOllMHbD0",
+      "area": "Jayanagar",
+      "category": "kirana"
+    },
+    {
+      "placeId": "ChIJSwz8YH4VrjsRAHA7ZhXVIQM",
+      "area": "Jayanagar",
+      "category": "kirana"
+    },
+    {
+      "placeId": "ChIJU4vHyqIVrjsR0vEAKed-bek",
+      "area": "Jayanagar",
+      "category": "kirana"
+    },
+    {
+      "placeId": "ChIJOzuG_qAVrjsRViJihGl_cKM",
+      "area": "Jayanagar",
+      "category": "kirana"
+    },
+    {
+      "placeId": "ChIJvQN3EqQVrjsRg1FLyc-TFZ0",
+      "area": "Jayanagar",
+      "category": "kirana"
+    },
+    {
+      "placeId": "ChIJB5ttoAkVrjsRNkxgZUH2RkI",
+      "area": "Jayanagar",
+      "category": "kirana"
+    },
+    {
+      "placeId": "ChIJsYadXbsVrjsR2z3bY3pqkHc",
+      "area": "Jayanagar",
+      "category": "kirana"
+    },
+    {
+      "placeId": "ChIJJ_y9z6QVrjsR-M6vua9ccZY",
+      "area": "Jayanagar",
+      "category": "kirana"
+    },
+    {
+      "placeId": "ChIJHWAwY5gVrjsR3rwUSJPPIiI",
+      "area": "Jayanagar",
+      "category": "kirana"
+    },
+    {
+      "placeId": "ChIJF3BE9KEVrjsRK6m2Js9RCh4",
+      "area": "Jayanagar",
+      "category": "kirana"
+    },
+    {
+      "placeId": "ChIJAQAAAKQVrjsRtCKS_YzJQ6E",
+      "area": "Jayanagar",
+      "category": "kirana"
+    },
+    {
+      "placeId": "ChIJ89D0FaIVrjsRYIsfKR6P7Bc",
+      "area": "Jayanagar",
+      "category": "kirana"
+    },
+    {
+      "placeId": "ChIJX-KimwkVrjsRRPtZjOs9Cq4",
+      "area": "Jayanagar",
+      "category": "kirana"
+    },
+    {
+      "placeId": "ChIJK-BIb5gVrjsRqS--r4FyyjM",
+      "area": "Jayanagar",
+      "category": "kirana"
+    },
+    {
+      "placeId": "ChIJ7V_tM5QVrjsRvNtM3tNNXXo",
+      "area": "Jayanagar",
+      "category": "kirana"
+    },
+    {
+      "placeId": "ChIJ0RogABIVrjsRawpLJO6Asug",
+      "area": "JP Nagar",
+      "category": "kirana"
+    },
+    {
+      "placeId": "ChIJteBVIwwVrjsRebrwZcOl-lc",
+      "area": "JP Nagar",
+      "category": "kirana"
+    },
+    {
+      "placeId": "ChIJofR5nNMVrjsRGmcKnbTSwkw",
+      "area": "JP Nagar",
+      "category": "kirana"
+    },
+    {
+      "placeId": "ChIJB3jBMgAVrjsRCyQn89gBrHQ",
+      "area": "JP Nagar",
+      "category": "kirana"
+    },
+    {
+      "placeId": "ChIJh2AuyjgVrjsRj5mEBy7v_1g",
+      "area": "JP Nagar",
+      "category": "kirana"
+    },
+    {
+      "placeId": "ChIJiao3A7RqrjsRy3MofOjEYbk",
+      "area": "JP Nagar",
+      "category": "kirana"
+    },
+    {
+      "placeId": "ChIJt2h7y2UVrjsRbM72Y8UoNxY",
+      "area": "JP Nagar",
+      "category": "kirana"
+    },
+    {
+      "placeId": "ChIJcy93YBYVrjsRWWq4xyIA6ak",
+      "area": "JP Nagar",
+      "category": "kirana"
+    },
+    {
+      "placeId": "ChIJc4jy6RQVrjsRj76H8lzpu1o",
+      "area": "JP Nagar",
+      "category": "kirana"
+    },
+    {
+      "placeId": "ChIJD9sRtRAVrjsR1EQe-36bRG0",
+      "area": "JP Nagar",
+      "category": "kirana"
+    },
+    {
+      "placeId": "ChIJRVtro0YVrjsRbfGrxIumy3E",
+      "area": "JP Nagar",
+      "category": "kirana"
+    },
+    {
+      "placeId": "ChIJYcuEKQAVrjsRGtlXEJNL4x4",
+      "area": "JP Nagar",
+      "category": "kirana"
+    },
+    {
+      "placeId": "ChIJ_3MlN5QVrjsRtHy2jdFr1Rc",
+      "area": "JP Nagar",
+      "category": "kirana"
+    },
+    {
+      "placeId": "ChIJH5gJ7xIVrjsRpjVkjZbi9qE",
+      "area": "JP Nagar",
+      "category": "kirana"
+    },
+    {
+      "placeId": "ChIJs59b9AIVrjsR9R3pdBZW2f0",
+      "area": "JP Nagar",
+      "category": "kirana"
+    },
+    {
+      "placeId": "ChIJcX3jzhYVrjsR6BgUVcwpxd0",
+      "area": "JP Nagar",
+      "category": "kirana"
+    },
+    {
+      "placeId": "ChIJCagLWrYVrjsRq_01VDVgArs",
+      "area": "JP Nagar",
+      "category": "kirana"
+    },
+    {
+      "placeId": "ChIJGyVS8wUVrjsRRyaPMu1NCbU",
+      "area": "JP Nagar",
+      "category": "kirana"
+    },
+    {
+      "placeId": "ChIJqV0kwiYVrjsRlNxXtZUlxmQ",
+      "area": "JP Nagar",
+      "category": "kirana"
+    },
+    {
+      "placeId": "ChIJNUjXCwIVrjsRnjd_g8G3CKE",
+      "area": "BTM Layout",
+      "category": "kirana"
+    },
+    {
+      "placeId": "ChIJu6yaCf0UrjsRLR5NvLzo5fg",
+      "area": "BTM Layout",
+      "category": "kirana"
+    },
+    {
+      "placeId": "ChIJpycpMDcVrjsREqeF8-pK59Y",
+      "area": "BTM Layout",
+      "category": "kirana"
+    },
+    {
+      "placeId": "ChIJL6AHclUVrjsRnDPWroaXeGg",
+      "area": "BTM Layout",
+      "category": "kirana"
+    },
+    {
+      "placeId": "ChIJB2BkFVYUrjsRfBvziBvpbHo",
+      "area": "BTM Layout",
+      "category": "kirana"
+    },
+    {
+      "placeId": "ChIJCS1z7wEVrjsRdnRQo-sFlBA",
+      "area": "BTM Layout",
+      "category": "kirana"
+    },
+    {
+      "placeId": "ChIJcXNsTP0UrjsROLUg9Dy24x8",
+      "area": "BTM Layout",
+      "category": "kirana"
+    },
+    {
+      "placeId": "ChIJSbwVZAAVrjsRQQjhQNCrL7E",
+      "area": "BTM Layout",
+      "category": "kirana"
+    },
+    {
+      "placeId": "ChIJ__UDmgMVrjsREwYTjcYYCDU",
+      "area": "BTM Layout",
+      "category": "kirana"
+    },
+    {
+      "placeId": "ChIJS7k0RfkUrjsRXB92gYYk9so",
+      "area": "BTM Layout",
+      "category": "kirana"
+    },
+    {
+      "placeId": "ChIJo_BlffsUrjsRVE_dgelixnY",
+      "area": "BTM Layout",
+      "category": "kirana"
+    },
+    {
+      "placeId": "ChIJi9kWfuMUrjsRl4H16ADQ_XE",
+      "area": "BTM Layout",
+      "category": "kirana"
+    },
+    {
+      "placeId": "ChIJ2YIWJeIUrjsROhwSRTkwmvg",
+      "area": "BTM Layout",
+      "category": "kirana"
+    },
+    {
+      "placeId": "ChIJ_9aJgv8UrjsR6PPfCAQHRHM",
+      "area": "BTM Layout",
+      "category": "kirana"
+    },
+    {
+      "placeId": "ChIJj6ccBeMUrjsRhHyKt11z8aI",
+      "area": "BTM Layout",
+      "category": "kirana"
+    },
+    {
+      "placeId": "ChIJbw-GrNQVrjsRTCxfsJSJ6qw",
+      "area": "BTM Layout",
+      "category": "kirana"
+    },
+    {
+      "placeId": "ChIJccXh1gMVrjsRon7PvPcO7JA",
+      "area": "BTM Layout",
+      "category": "kirana"
+    },
+    {
+      "placeId": "ChIJU-Nh_4UVrjsR9CpOZBIf3dE",
+      "area": "BTM Layout",
+      "category": "kirana"
+    },
+    {
+      "placeId": "ChIJFQyV3x0VrjsRnGu8uP10EWo",
+      "area": "BTM Layout",
+      "category": "kirana"
+    },
+    {
+      "placeId": "ChIJse7UgPwUrjsRyds6zwT-Los",
+      "area": "BTM Layout",
+      "category": "kirana"
+    },
+    {
+      "placeId": "ChIJWXwDfPkTrjsR3P2iORxuFJ8",
+      "area": "Whitefield",
+      "category": "kirana"
+    },
+    {
+      "placeId": "ChIJcRRGqQYOrjsRu65gjGn764M",
+      "area": "Whitefield",
+      "category": "kirana"
+    },
+    {
+      "placeId": "ChIJWUPQ9vYNrjsR_Fxj4b_ZYdE",
+      "area": "Whitefield",
+      "category": "kirana"
+    },
+    {
+      "placeId": "ChIJ0XrZirENrjsRXknr3_I57XE",
+      "area": "Whitefield",
+      "category": "kirana"
+    },
+    {
+      "placeId": "ChIJ64DNExoOrjsRi97bBUyQKaY",
+      "area": "Whitefield",
+      "category": "kirana"
+    },
+    {
+      "placeId": "ChIJQ5jSg_ARrjsRfariuxPIeaw",
+      "area": "Whitefield",
+      "category": "kirana"
+    },
+    {
+      "placeId": "ChIJ3fxCgO8RrjsRkmVR-pI9BSU",
+      "area": "Whitefield",
+      "category": "kirana"
+    },
+    {
+      "placeId": "ChIJ8YUzWAANrjsRdbIntZKDW88",
+      "area": "Whitefield",
+      "category": "kirana"
+    },
+    {
+      "placeId": "ChIJES9FJmsNrjsRK-o6m53tUT0",
+      "area": "Whitefield",
+      "category": "kirana"
+    },
+    {
+      "placeId": "ChIJP841UwcOrjsRZmoTKPrMDq4",
+      "area": "Whitefield",
+      "category": "kirana"
+    },
+    {
+      "placeId": "ChIJ_UVP8wYOrjsRAAAA0KROomw",
+      "area": "Whitefield",
+      "category": "kirana"
+    },
+    {
+      "placeId": "ChIJtcIehkMTrjsRFjd7Er-CUog",
+      "area": "Whitefield",
+      "category": "kirana"
+    },
+    {
+      "placeId": "ChIJA7wj8BMSrjsROKK4nf2PcCA",
+      "area": "Whitefield",
+      "category": "kirana"
+    },
+    {
+      "placeId": "ChIJxXZgUCwNrjsRos34D0qT7LA",
+      "area": "Whitefield",
+      "category": "kirana"
+    },
+    {
+      "placeId": "ChIJXcDYatwNrjsRkCNDI-es87g",
+      "area": "Whitefield",
+      "category": "kirana"
+    },
+    {
+      "placeId": "ChIJ59-5jAYOrjsRFusaw9Du5vg",
+      "area": "Whitefield",
+      "category": "kirana"
+    },
+    {
+      "placeId": "ChIJuyOWcPwNrjsRupchh4rtoKg",
+      "area": "Whitefield",
+      "category": "kirana"
+    },
+    {
+      "placeId": "ChIJvd1VE3ITrjsRxAXody-YCpY",
+      "area": "Whitefield",
+      "category": "kirana"
+    },
+    {
+      "placeId": "ChIJAxX9qu8PrjsRH3pr5uQTfXQ",
+      "area": "Whitefield",
+      "category": "kirana"
+    },
+    {
+      "placeId": "ChIJG9MynBUOrjsRGEGdYrJg7_U",
+      "area": "Whitefield",
+      "category": "kirana"
+    },
+    {
+      "placeId": "ChIJR2XshusTrjsRk9pPvFJEjFo",
+      "area": "Marathahalli",
+      "category": "kirana"
+    },
+    {
+      "placeId": "ChIJ07qt6VQTrjsR-q5DuZO_OGQ",
+      "area": "Marathahalli",
+      "category": "kirana"
+    },
+    {
+      "placeId": "ChIJiZuJacwTrjsRRU2EqqorQ_I",
+      "area": "Marathahalli",
+      "category": "kirana"
+    },
+    {
+      "placeId": "ChIJlZCabEoSrjsRP0mPjCowwic",
+      "area": "Marathahalli",
+      "category": "kirana"
+    },
+    {
+      "placeId": "ChIJmYPMIwATrjsRoSWnEb9v9-E",
+      "area": "Marathahalli",
+      "category": "kirana"
+    },
+    {
+      "placeId": "ChIJnz_ImkATrjsR07l3TcwlQOI",
+      "area": "Marathahalli",
+      "category": "kirana"
+    },
+    {
+      "placeId": "ChIJm2fRZEoSrjsRAAdrHuEPtfU",
+      "area": "Marathahalli",
+      "category": "kirana"
+    },
+    {
+      "placeId": "ChIJo7J-GcwTrjsRFC598R6ZKWk",
+      "area": "Marathahalli",
+      "category": "kirana"
+    },
+    {
+      "placeId": "ChIJWVUVjoETrjsRsLtqd_0iJXQ",
+      "area": "Marathahalli",
+      "category": "kirana"
+    },
+    {
+      "placeId": "ChIJidUKwzASrjsR0rDOlmkwq_Q",
+      "area": "Marathahalli",
+      "category": "kirana"
+    },
+    {
+      "placeId": "ChIJS8VzxjUSrjsRw_J-Nn0fu2c",
+      "area": "Marathahalli",
+      "category": "kirana"
+    },
+    {
+      "placeId": "ChIJD4gpQwQTrjsRGALAqfdm7ls",
+      "area": "Marathahalli",
+      "category": "kirana"
+    },
+    {
+      "placeId": "ChIJf-n7YFISrjsRxb6hHVGwumM",
+      "area": "Marathahalli",
+      "category": "kirana"
+    },
+    {
+      "placeId": "ChIJN60gIgATrjsRhtasJPL5a10",
+      "area": "Marathahalli",
+      "category": "kirana"
+    },
+    {
+      "placeId": "ChIJQbiq1c4TrjsRAAAAMNduBlo",
+      "area": "Marathahalli",
+      "category": "kirana"
+    },
+    {
+      "placeId": "ChIJMaQhpM4TrjsRgnAYSHZsAl8",
+      "area": "Marathahalli",
+      "category": "kirana"
+    },
+    {
+      "placeId": "ChIJCdHWIMYTrjsR7pM2y7vxZjA",
+      "area": "Marathahalli",
+      "category": "kirana"
+    },
+    {
+      "placeId": "ChIJSa8j3ogTrjsRZb8HH12Uj7g",
+      "area": "Marathahalli",
+      "category": "kirana"
+    },
+    {
+      "placeId": "ChIJWRAZDrgTrjsRmRQMQ_pAlx4",
+      "area": "Marathahalli",
+      "category": "kirana"
+    },
+    {
+      "placeId": "ChIJFazttlMRrjsR7CVtENr4GZ0",
+      "area": "Marathahalli",
+      "category": "kirana"
+    },
+    {
+      "placeId": "ChIJL_1hMQATrjsRVvRS6uWhZ3I",
+      "area": "Bellandur",
+      "category": "kirana"
+    },
+    {
+      "placeId": "ChIJNXx7UXUTrjsR6vaiuSAgL6E",
+      "area": "Bellandur",
+      "category": "kirana"
+    },
+    {
+      "placeId": "ChIJJ65jdA4TrjsRELG9kOQ1tog",
+      "area": "Bellandur",
+      "category": "kirana"
+    },
+    {
+      "placeId": "ChIJC_EM33MTrjsRx-wp4xk9gPk",
+      "area": "Bellandur",
+      "category": "kirana"
+    },
+    {
+      "placeId": "ChIJMymj3HMTrjsR8sp1lBYvcaU",
+      "area": "Bellandur",
+      "category": "kirana"
+    },
+    {
+      "placeId": "ChIJJ6BDx4cTrjsRLEc9_5TkuRY",
+      "area": "Bellandur",
+      "category": "kirana"
+    },
+    {
+      "placeId": "ChIJ1wiEyXQTrjsRc1Hkcx1bVGQ",
+      "area": "Bellandur",
+      "category": "kirana"
+    },
+    {
+      "placeId": "ChIJmw0O36cTrjsRkLCZP2PZX2I",
+      "area": "Bellandur",
+      "category": "kirana"
+    },
+    {
+      "placeId": "ChIJ983lh3MTrjsRstbVMkctFgo",
+      "area": "Bellandur",
+      "category": "kirana"
+    },
+    {
+      "placeId": "ChIJHQHmy6ETrjsRCjhPg5aLSk0",
+      "area": "Bellandur",
+      "category": "kirana"
+    },
+    {
+      "placeId": "ChIJ0S9hAqETrjsRaxic3nPGsBI",
+      "area": "Bellandur",
+      "category": "kirana"
+    },
+    {
+      "placeId": "ChIJ_dgndOATrjsRxGd-BFS3L_E",
+      "area": "Bellandur",
+      "category": "kirana"
+    },
+    {
+      "placeId": "ChIJJU0lsAMTrjsRdjhsGlBgSQU",
+      "area": "Bellandur",
+      "category": "kirana"
+    },
+    {
+      "placeId": "ChIJd14WvVYTrjsR9HgIHYgjxPs",
+      "area": "Bellandur",
+      "category": "kirana"
+    },
+    {
+      "placeId": "ChIJ2f57ZAETrjsRWSmMjQKo804",
+      "area": "Bellandur",
+      "category": "kirana"
+    },
+    {
+      "placeId": "ChIJ1_a2C2kTrjsRxgoesvOTEGE",
+      "area": "Bellandur",
+      "category": "kirana"
+    },
+    {
+      "placeId": "ChIJzZ0hpKYTrjsRbs0xd6uztkU",
+      "area": "Bellandur",
+      "category": "kirana"
+    },
+    {
+      "placeId": "ChIJQ9-a-QgTrjsR16E3lHUWrkE",
+      "area": "Bellandur",
+      "category": "kirana"
+    },
+    {
+      "placeId": "ChIJg5BKg8UTrjsR8O2f77a8lIk",
+      "area": "Bellandur",
+      "category": "kirana"
+    },
+    {
+      "placeId": "ChIJVVVVVSoWrjsRNnZ8qbPIWe4",
+      "area": "Malleshwaram",
+      "category": "kirana"
+    },
+    {
+      "placeId": "ChIJ255HMiUWrjsRIqn2IvedYUM",
+      "area": "Malleshwaram",
+      "category": "kirana"
+    },
+    {
+      "placeId": "ChIJu2zNGy0WrjsREb6LIwabqoY",
+      "area": "Malleshwaram",
+      "category": "kirana"
+    },
+    {
+      "placeId": "ChIJE2BEG2kXrjsReMBQ-Tu0H-8",
+      "area": "Malleshwaram",
+      "category": "kirana"
+    },
+    {
+      "placeId": "ChIJLxKg7yQWrjsRNP23_fZ5ygk",
+      "area": "Malleshwaram",
+      "category": "kirana"
+    },
+    {
+      "placeId": "ChIJwyZSciwXrjsRETYcoztXqaY",
+      "area": "Malleshwaram",
+      "category": "kirana"
+    },
+    {
+      "placeId": "ChIJf5EVE4cXrjsRL82Il5SoLOY",
+      "area": "Malleshwaram",
+      "category": "kirana"
+    },
+    {
+      "placeId": "ChIJa5AdtwwXrjsRHA-W1VT3hOI",
+      "area": "Malleshwaram",
+      "category": "kirana"
+    },
+    {
+      "placeId": "ChIJVVVVVSoWrjsRR1yNFkryRzc",
+      "area": "Malleshwaram",
+      "category": "kirana"
+    },
+    {
+      "placeId": "ChIJNxvseDoWrjsRTE44IZhMyX4",
+      "area": "Malleshwaram",
+      "category": "kirana"
+    },
+    {
+      "placeId": "ChIJaZjsJfoXrjsRLn1d4ZuqLFw",
+      "area": "Malleshwaram",
+      "category": "kirana"
+    },
+    {
+      "placeId": "ChIJu6IqcXcXrjsRKmfCGhTuFFc",
+      "area": "Malleshwaram",
+      "category": "kirana"
+    },
+    {
+      "placeId": "ChIJq1fOljoWrjsRflmrqGv9i7A",
+      "area": "Malleshwaram",
+      "category": "kirana"
+    },
+    {
+      "placeId": "ChIJYwMPQiMWrjsR2-EyPWTIZkA",
+      "area": "Malleshwaram",
+      "category": "kirana"
+    },
+    {
+      "placeId": "ChIJsezedAAXrjsRk-IyiaLO3DY",
+      "area": "Malleshwaram",
+      "category": "kirana"
+    },
+    {
+      "placeId": "ChIJkeayKJs9rjsRdrpQUVE67sU",
+      "area": "Malleshwaram",
+      "category": "kirana"
+    },
+    {
+      "placeId": "ChIJvWBoQCwWrjsRwyOOMAFKSCE",
+      "area": "Malleshwaram",
+      "category": "kirana"
+    },
+    {
+      "placeId": "ChIJeT3rHDAWrjsRtgLOs4tWl1A",
+      "area": "Malleshwaram",
+      "category": "kirana"
+    },
+    {
+      "placeId": "ChIJhUeRxy0WrjsRlLEhQX1EQyc",
+      "area": "Malleshwaram",
+      "category": "kirana"
+    },
+    {
+      "placeId": "ChIJ80ENaSgWrjsRrODlwYx7P10",
+      "area": "Malleshwaram",
+      "category": "kirana"
+    },
+    {
+      "placeId": "ChIJv7kVuBAVrjsRL6y31Ct4SaA",
+      "area": "JP Nagar",
+      "category": "juice"
+    },
+    {
+      "placeId": "ChIJi3QaD3gVrjsRHTV8TmPU0C8",
+      "area": "JP Nagar",
+      "category": "juice"
+    }
+  ]
+}

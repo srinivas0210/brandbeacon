@@ -1,0 +1,8 @@
+node_modules/
+package-lock.json
+package.json
+.site.json
+.check-*.html
+.netlify/
+# Generated at build from GOOGLE_MAPS_API_KEY — keep secrets out of git
+config.js
