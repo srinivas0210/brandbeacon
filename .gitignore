@@ -9,9 +9,13 @@ website/config.js
 .env
 .env.*
 
+# Raw source photos (optimized copies live in website/assets/displays)
+concept displays/
+
 # OS / editor
 .DS_Store
 *.log
 .check-*.html
 .site.json
 .spots-live.json
+website/node_modules/

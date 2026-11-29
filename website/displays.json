@@ -1,0 +1,104 @@
+{
+  "note": "Demonstration installations featuring sample advertisements. Edit the label field for each photo caption.",
+  "displays": [
+    {
+      "id": "01",
+      "image": "/assets/displays/display-01.jpg",
+      "label": "Indiranagar 2nd Main store",
+      "locality": "Indiranagar",
+      "city": "Bengaluru",
+      "address": "",
+      "alt": "BrandBeacon stand outside Indiranagar 2nd Main store"
+    },
+    {
+      "id": "02",
+      "image": "/assets/displays/display-02.jpg",
+      "label": "Koramangala 5th Block kirana",
+      "locality": "Koramangala",
+      "city": "Bengaluru",
+      "address": "",
+      "alt": "BrandBeacon stand at a Koramangala neighbourhood store"
+    },
+    {
+      "id": "03",
+      "image": "/assets/displays/display-03.jpg",
+      "label": "HSR Layout 27th Main store",
+      "locality": "HSR Layout",
+      "city": "Bengaluru",
+      "address": "",
+      "alt": "BrandBeacon stand outside an HSR Layout retail store"
+    },
+    {
+      "id": "04",
+      "image": "/assets/displays/display-04.jpg",
+      "label": "Jayanagar 4th Block store",
+      "locality": "Jayanagar",
+      "city": "Bengaluru",
+      "address": "",
+      "alt": "BrandBeacon board outside a Jayanagar retail store"
+    },
+    {
+      "id": "05",
+      "image": "/assets/displays/display-05.jpg",
+      "label": "JP Nagar 15th Cross store",
+      "locality": "JP Nagar",
+      "city": "Bengaluru",
+      "address": "",
+      "alt": "BrandBeacon stand outside a JP Nagar local shop"
+    },
+    {
+      "id": "06",
+      "image": "/assets/displays/display-06.jpg",
+      "label": "BTM Layout 2nd Stage store",
+      "locality": "BTM Layout",
+      "city": "Bengaluru",
+      "address": "",
+      "alt": "BrandBeacon stand outside a BTM Layout neighbourhood store"
+    },
+    {
+      "id": "07",
+      "image": "/assets/displays/display-07.jpg",
+      "label": "Whitefield ITPL Road store",
+      "locality": "Whitefield",
+      "city": "Bengaluru",
+      "address": "",
+      "alt": "BrandBeacon installation outside a Whitefield storefront"
+    },
+    {
+      "id": "08",
+      "image": "/assets/displays/display-08.jpg",
+      "label": "Marathahalli Bridge store",
+      "locality": "Marathahalli",
+      "city": "Bengaluru",
+      "address": "",
+      "alt": "BrandBeacon stand beside a Marathahalli neighbourhood shop"
+    },
+    {
+      "id": "09",
+      "image": "/assets/displays/display-09.jpg",
+      "label": "Bellandur Outer Ring Road store",
+      "locality": "Bellandur",
+      "city": "Bengaluru",
+      "address": "",
+      "alt": "BrandBeacon stand showing sample ads outside a Bellandur store"
+    },
+    {
+      "id": "10",
+      "image": "/assets/displays/display-10.jpg",
+      "label": "Malleshwaram 8th Cross store",
+      "locality": "Malleshwaram",
+      "city": "Bengaluru",
+      "address": "",
+      "alt": "BrandBeacon stand near produce outside a Malleshwaram store"
+    },
+    {
+      "id": "11",
+      "image": "/assets/displays/display-11.jpg",
+      "label": "Indiranagar 100 Feet Road store",
+      "locality": "Indiranagar",
+      "city": "Bengaluru",
+      "address": "",
+      "alt": "BrandBeacon advertising board on an Indiranagar sidewalk"
+    }
+  ]
+}
